@@ -1,0 +1,28 @@
+{
+  "id": "saldo",
+  "slug": "saldo",
+  "type": "truques",
+  "title": "Definir o saldo da família",
+  "category": "Dinheiro",
+  "summary": "Escolha o valor exato que ficará no caixa.",
+  "steps": [
+    "Substitua 25000 pelo saldo desejado. Esse comando também pode reduzir seu dinheiro. Use uma cópia da partida.",
+    "Confira o valor na tela da família antes de salvar."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "money 25000"
+}

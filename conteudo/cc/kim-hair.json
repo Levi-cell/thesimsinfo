@@ -1,0 +1,33 @@
+{
+  "id": "kim-hair",
+  "slug": "kim-hair",
+  "type": "cc",
+  "title": "Kim Hair",
+  "category": "Cabelo",
+  "summary": "Combine um penteado em 24 cores com mechas frontais.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Escolha o penteado e procure as mechas adicionais na seção de acessórios."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/kim-hair"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "arethabee",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

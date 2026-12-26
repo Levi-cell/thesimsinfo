@@ -1,0 +1,28 @@
+{
+  "id": "ativar",
+  "slug": "ativar",
+  "type": "guias",
+  "title": "Ativar truques",
+  "category": "Truques",
+  "summary": "Prepare uma partida separada para experimentar recursos nativos.",
+  "steps": [
+    "Use Salvar como e dê outro nome à cópia.",
+    "Abra a barra conforme sua plataforma abaixo. Consulte a seção do seu modo no guia oficial. Faça a ativação avançada apenas se pedida, antes do código escolhido.",
+    "Confirme cada entrada e verifique o efeito no painel correspondente."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Confira o modo de jogo, o Sim ativo e o teclado. Volte à cópia anterior se necessário."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "tool",
+  "slug": "tool",
+  "type": "mods",
+  "title": "T.O.O.L.",
+  "category": "Construção",
+  "summary": "Ajuste objetos além do limite do lote.",
+  "steps": [
+    "Procure T.O.O.L. e siga Download. Coloque .ts4script e .package diretamente em Mods.",
+    "Em um lote de teste, confira as interações de objeto do T.O.O.L. no Modo Simulação antes de mover algo para fora."
+  ],
+  "keywords": [
+    "tool"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://twistedmexi.com/Mods/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "TwistedMexi",
+  "version": null,
+  "dependencies": {},
+  "history": [],
+  "translation": null,
+  "requirementsKnown": false
+}

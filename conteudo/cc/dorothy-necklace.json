@@ -1,0 +1,33 @@
+{
+  "id": "dorothy-necklace",
+  "slug": "dorothy-necklace",
+  "type": "cc",
+  "title": "Dorothy Necklace",
+  "category": "Acessórios",
+  "summary": "Complete o visual com colares em camadas e uma pedra central.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Selecione um look com o pescoço livre e procure Dorothy entre os colares."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/dorothy-necklace"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "arethabee",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kit-acampamento-no-quintal",
+  "slug": "kit-acampamento-no-quintal",
+  "type": "pacotes",
+  "title": "Kit Acampamento no Quintal",
+  "category": "Kit",
+  "summary": "Prepare uma noite de acampamento para crianças no quintal.",
+  "steps": [
+    "Confira a instalação no seu gerenciador de pacotes. Marque este kit em Minha coleção. No jogo, filtre pelo kit no modo Construção ou no Criar um Sim conforme o tipo de conteúdo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/buy/addon/the-sims-4-little-campers-kit"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

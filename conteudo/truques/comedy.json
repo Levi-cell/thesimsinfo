@@ -1,0 +1,36 @@
+{
+  "id": "comedy",
+  "slug": "comedy",
+  "type": "truques",
+  "title": "Comédia",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Comédia do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Use o microfone e experimente contar piadas para uma plateia."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "comedy",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/comedy-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_comedy"
+}

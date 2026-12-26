@@ -1,0 +1,44 @@
+{
+  "id": "bug-life",
+  "slug": "bug-life",
+  "type": "mods",
+  "title": "Bug Life",
+  "category": "Natureza",
+  "summary": "Encha o jardim de insetos e chame uma equipe para controlar pragas.",
+  "steps": [
+    "Entre em um lote com jardim e observe o exterior em horários diferentes. Quando aparecerem insetos, procure o serviço de dedetização no telefone."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [
+    "retiro",
+    "estacoes",
+    "eco"
+  ],
+  "sources": [
+    "https://lot51.cc/mods/bug-life"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "3.1",
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "3.1",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/bug-life",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

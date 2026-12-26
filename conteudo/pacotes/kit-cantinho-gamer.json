@@ -1,0 +1,25 @@
+{
+  "id": "kit-cantinho-gamer",
+  "slug": "kit-cantinho-gamer",
+  "type": "pacotes",
+  "title": "Kit Cantinho Gamer",
+  "category": "Kit",
+  "summary": "Monte uma estação de jogos com acessórios de computador.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

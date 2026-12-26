@@ -1,0 +1,27 @@
+{
+  "id": "galera",
+  "slug": "galera",
+  "type": "pacotes",
+  "title": "Junte-se à Galera",
+  "category": "Expansão",
+  "summary": "Monte clubes e organize encontros em Windenburg.",
+  "steps": [
+    "Procure Junte-se à Galera na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Get Together"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

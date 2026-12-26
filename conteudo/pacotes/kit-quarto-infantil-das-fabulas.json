@@ -1,0 +1,25 @@
+{
+  "id": "kit-quarto-infantil-das-fabulas",
+  "slug": "kit-quarto-infantil-das-fabulas",
+  "type": "pacotes",
+  "title": "Kit Quarto Infantil das Fábulas",
+  "category": "Kit",
+  "summary": "Monte um quarto de bebê com decoração inspirada em fábulas.",
+  "steps": [
+    "Confira a instalação no seu gerenciador de pacotes. Marque este kit em Minha coleção. No jogo, filtre pelo kit no modo Construção ou no Criar um Sim conforme o tipo de conteúdo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/buy/addon/the-sims-4-storybook-nursery-kit"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

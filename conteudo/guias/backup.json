@@ -1,0 +1,26 @@
+{
+  "id": "backup",
+  "slug": "backup",
+  "type": "guias",
+  "title": "Fazer backup e restaurar",
+  "category": "Manutenção",
+  "summary": "Proteja famílias, lotes e preferências antes de atualizar.",
+  "steps": [
+    "Feche o jogo e aguarde a sincronização. Copie a pasta The Sims 4 inteira para fora de Electronic Arts, de preferência em outra unidade. Inclua a data no nome.",
+    "Compare o tamanho e confira saves, Tray e Mods na cópia. Guarde uma cópia intacta.",
+    "Para restaurar, feche o jogo e mova a pasta ativa para outro local seguro. Copie a reserva de volta com o nome The Sims 4. Confira a lista de partidas antes de jogar."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/backing-up-and-resetting-the-sims-4/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Se a lista vier vazia, saia sem salvar. Confira se existe uma pasta extra antes de saves e se Documentos foi redirecionado."
+}

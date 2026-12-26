@@ -1,0 +1,27 @@
+{
+  "id": "escola",
+  "slug": "escola",
+  "type": "pacotes",
+  "title": "Vida no Ensino Médio",
+  "category": "Expansão",
+  "summary": "Acompanhe adolescentes na escola em Copperdale.",
+  "steps": [
+    "Procure Vida no Ensino Médio na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "High School Years"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

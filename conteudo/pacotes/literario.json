@@ -1,0 +1,27 @@
+{
+  "id": "literario",
+  "slug": "literario",
+  "type": "pacotes",
+  "title": "Kit Refúgio Literário",
+  "category": "Kit",
+  "summary": "Decore um canto de leitura com estantes.",
+  "steps": [
+    "Procure Kit Refúgio Literário na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Book Nook"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

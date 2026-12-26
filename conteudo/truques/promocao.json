@@ -1,0 +1,28 @@
+{
+  "id": "promocao",
+  "slug": "promocao",
+  "type": "truques",
+  "title": "Conseguir uma promoção",
+  "category": "Carreiras",
+  "summary": "Avance na profissão do Sim.",
+  "steps": [
+    "O exemplo usa a carreira de Pintura. Selecione um Sim que já trabalhe nela e use o comando para subir um cargo. Para outra profissão, troque painter pelo identificador oficial da carreira. Confira o painel profissional antes de salvar."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "careers.promote painter"
+}

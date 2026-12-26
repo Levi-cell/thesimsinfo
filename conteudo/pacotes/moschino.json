@@ -1,0 +1,25 @@
+{
+  "id": "moschino",
+  "slug": "moschino",
+  "type": "pacotes",
+  "title": "Moschino",
+  "category": "Coleção de objetos",
+  "summary": "Monte um estúdio e explore a fotografia de moda.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/stuff-packs"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "quintal",
+  "slug": "quintal",
+  "type": "pacotes",
+  "title": "Diversão no Quintal",
+  "category": "Coleção de objetos",
+  "summary": "Organize uma tarde com escorregador de água.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/stuff-packs"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

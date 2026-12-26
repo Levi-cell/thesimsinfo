@@ -1,0 +1,36 @@
+{
+  "id": "programming",
+  "slug": "programming",
+  "type": "truques",
+  "title": "Programação",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Programação do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Use um computador e explore as novas opções de programação."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "programming",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/programming-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_programming"
+}

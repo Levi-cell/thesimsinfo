@@ -1,0 +1,26 @@
+{
+  "id": "limpeza",
+  "slug": "limpeza",
+  "type": "truques",
+  "title": "Limpar ou sujar um objeto",
+  "category": "Casa",
+  "summary": "Prepare um cenário ou recupere uma peça suja.",
+  "steps": [
+    "Abra a interação especial em uma bancada que aceite sujeira. Escolha Deixar Sujo ou Deixar Limpo, conforme o estado atual."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada"
+}

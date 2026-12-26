@@ -1,0 +1,33 @@
+{
+  "id": "live-in-business",
+  "slug": "live-in-business",
+  "type": "mods",
+  "title": "Live in Business",
+  "category": "Carreiras",
+  "summary": "Abra um pequeno negócio dentro da residência dos Sims.",
+  "steps": [
+    "Adicione ao lote residencial o traço ou desafio da atividade escolhida. Procure a opção de abrir o negócio na porta. Alguns tipos exigem expansões, como a clínica veterinária."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [
+    "pets"
+  ],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/live-in-business"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "LittleMsSam",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": false,
+  "dependencies": {
+    "xml-injector": null
+  }
+}

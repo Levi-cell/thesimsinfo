@@ -1,0 +1,25 @@
+{
+  "id": "kit-banho-e-higiene",
+  "slug": "kit-banho-e-higiene",
+  "type": "pacotes",
+  "title": "Kit Banho e Higiene",
+  "category": "Kit",
+  "summary": "Complete as prateleiras do banheiro com itens de higiene.",
+  "steps": [
+    "Confira a instalação no seu gerenciador de pacotes. Marque este kit em Minha coleção. No jogo, filtre pelo kit no modo Construção ou no Criar um Sim conforme o tipo de conteúdo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/buy/addon/the-sims-4-bathroom-clutter-kit"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

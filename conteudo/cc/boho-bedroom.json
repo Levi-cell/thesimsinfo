@@ -1,0 +1,32 @@
+{
+  "id": "boho-bedroom",
+  "slug": "boho-bedroom",
+  "type": "cc",
+  "title": "Boho Collection • Bedroom",
+  "category": "Móveis",
+  "summary": "Monte um quarto com cama de casal, macramê e cadeira suspensa.",
+  "steps": [
+    "No modo Construção, filtre conteúdo personalizado. Procure a cama entre os itens de conforto e teste a altura da cadeira."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/build-buy/boho-bedroom"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "sixamcc",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

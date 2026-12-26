@@ -1,0 +1,36 @@
+{
+  "id": "fitness",
+  "slug": "fitness",
+  "type": "truques",
+  "title": "Ginástica",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Ginástica do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Experimente uma esteira para treinar a forma física."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "fitness",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/fitness-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level skill_fitness"
+}

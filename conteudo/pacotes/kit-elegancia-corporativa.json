@@ -1,0 +1,25 @@
+{
+  "id": "kit-elegancia-corporativa",
+  "slug": "kit-elegancia-corporativa",
+  "type": "pacotes",
+  "title": "Kit Elegância Corporativa",
+  "category": "Kit",
+  "summary": "Monte um visual de escritório com peças sociais.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

@@ -1,0 +1,30 @@
+[Unit]
+Description=Modoteca | Guia de jogo
+After=network.target
+
+[Service]
+Type=simple
+User=modoteca
+Group=modoteca
+WorkingDirectory=/opt/modoteca/current
+EnvironmentFile=/etc/modoteca/site.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/modoteca/current/.venv/bin/gunicorn --workers 1 --threads 3 --bind 127.0.0.1:18746 --timeout 25 --max-requests 2500 --max-requests-jitter 200 --error-logfile - config.wsgi:application
+Restart=on-failure
+RestartSec=5s
+MemoryHigh=175M
+MemoryMax=230M
+CPUQuota=50%
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

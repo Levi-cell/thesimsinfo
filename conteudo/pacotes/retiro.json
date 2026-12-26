@@ -1,0 +1,27 @@
+{
+  "id": "retiro",
+  "slug": "retiro",
+  "type": "pacotes",
+  "title": "Retiro ao Ar Livre",
+  "category": "Pacote de jogo",
+  "summary": "Acampe e colete ervas em Granite Falls.",
+  "steps": [
+    "Procure Retiro ao Ar Livre na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Outdoor Retreat"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

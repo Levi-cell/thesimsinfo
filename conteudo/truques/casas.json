@@ -1,0 +1,28 @@
+{
+  "id": "casas",
+  "slug": "casas",
+  "type": "truques",
+  "title": "Mudar de casa sem pagar",
+  "category": "Dinheiro",
+  "summary": "Escolha um imóvel mesmo sem saldo suficiente.",
+  "steps": [
+    "Use na tela de escolha do lote ao mudar a família de casa. Depois da mudança, digite freerealestate off para voltar aos preços normais."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta no computador. Nos consoles, siga a ativação de Simulação.",
+  "command": "freerealestate on"
+}

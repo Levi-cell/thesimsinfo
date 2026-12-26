@@ -1,0 +1,29 @@
+{
+  "id": "xml-injector",
+  "slug": "xml-injector",
+  "type": "mods",
+  "title": "XML Injector",
+  "category": "Bibliotecas",
+  "summary": "Disponibilize interações extras necessárias para outros mods.",
+  "steps": [
+    "Instale uma única cópia do script. Use o pacote de teste oferecido pelo criador para confirmar a instalação e siga as instruções para retirar apenas o teste."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/xml-injector"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "ScumbumboCF",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {}
+}

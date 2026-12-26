@@ -1,0 +1,27 @@
+{
+  "id": "negocios",
+  "slug": "negocios",
+  "type": "pacotes",
+  "title": "Ócio e Negócios",
+  "category": "Expansão",
+  "summary": "Abra um pequeno negócio em Nordhaven.",
+  "steps": [
+    "Procure Ócio e Negócios na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Businesses and Hobbies"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

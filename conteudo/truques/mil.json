@@ -1,0 +1,28 @@
+{
+  "id": "mil",
+  "slug": "mil",
+  "type": "truques",
+  "title": "Receber § 1.000",
+  "category": "Dinheiro",
+  "summary": "Complete o orçamento para pagar uma conta pequena.",
+  "steps": [
+    "No modo Simulação, use o código uma vez para acrescentar mil simoleons. O comando rosebud tem o mesmo efeito."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta no computador. Nos consoles, siga a ativação de Simulação.",
+  "command": "kaching"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "custom-channel-injector",
+  "slug": "custom-channel-injector",
+  "type": "mods",
+  "title": "Custom Channel Injector",
+  "category": "Bibliotecas",
+  "summary": "Permita canais personalizados na TV e no aparelho de som.",
+  "steps": [
+    "Retire a edição antiga de SashaT1804 antes de instalar. Teste no aparelho indicado por um canal instalado separadamente. O script sozinho não inclui uma programação."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/custom-channel-injector"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.2",
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.2",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/custom-channel-injector",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

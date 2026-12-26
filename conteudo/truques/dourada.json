@@ -1,0 +1,28 @@
+{
+  "id": "dourada",
+  "slug": "dourada",
+  "type": "truques",
+  "title": "Melhorar a horta com uma galinha",
+  "category": "Animais",
+  "summary": "Aproveite o efeito da galinha dourada.",
+  "steps": [
+    "Dê à galinha dourada acesso à plantação. Acompanhe a qualidade das plantas próximas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [
+    "campo"
+  ],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

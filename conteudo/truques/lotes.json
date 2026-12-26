@@ -1,0 +1,28 @@
+{
+  "id": "lotes",
+  "slug": "lotes",
+  "type": "truques",
+  "title": "Editar lotes bloqueados",
+  "category": "Construção",
+  "summary": "Construa em locais com edição restrita.",
+  "steps": [
+    "Visite o terreno e ative a edição livre. Evite remover objetos necessários para as tarefas dos Sims nesse local."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta",
+  "command": "bb.enablefreebuild"
+}

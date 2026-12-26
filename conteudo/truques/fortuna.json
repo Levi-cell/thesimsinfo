@@ -1,0 +1,28 @@
+{
+  "id": "fortuna",
+  "slug": "fortuna",
+  "type": "truques",
+  "title": "Ganhar § 50.000",
+  "category": "Dinheiro",
+  "summary": "Aumente o saldo da família para comprar ou reformar uma casa.",
+  "steps": [
+    "Abra a família que quer beneficiar no modo Simulação. Confira o saldo no canto da tela, execute o comando e veja o acréscimo de 50 mil. Repita para somar outra parcela."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta no computador. Nos consoles, siga a ativação de Simulação.",
+  "command": "motherlode"
+}

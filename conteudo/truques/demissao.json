@@ -1,0 +1,28 @@
+{
+  "id": "demissao",
+  "slug": "demissao",
+  "type": "truques",
+  "title": "Sair da profissão",
+  "category": "Carreiras",
+  "summary": "Deixe a carreira atual para mudar de área.",
+  "steps": [
+    "O exemplo usa a carreira de Pintura. Selecione um Sim que já trabalhe nela e use o comando para abandonar a carreira. Para outra profissão, troque painter pelo identificador oficial da carreira. Confira o painel profissional antes de salvar."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "careers.remove_career painter"
+}

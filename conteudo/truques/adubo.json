@@ -1,0 +1,26 @@
+{
+  "id": "adubo",
+  "slug": "adubo",
+  "type": "truques",
+  "title": "Fertilizar o canteiro",
+  "category": "Jardinagem",
+  "summary": "Acelere a melhoria da planta a partir do nível 3.",
+  "steps": [
+    "Com o jardineiro no nível 3, selecione Fertilizar na planta e escolha o material no inventário. Observe a evolução da qualidade."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

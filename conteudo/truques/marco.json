@@ -1,0 +1,28 @@
+{
+  "id": "marco",
+  "slug": "marco",
+  "type": "truques",
+  "title": "Concluir um marco",
+  "category": "Aspirações",
+  "summary": "Avance a etapa atual de uma aspiração.",
+  "steps": [
+    "Confira a etapa atual na aba de aspirações. Execute o comando e veja se o próximo conjunto de objetivos apareceu."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "aspirations.complete_current_milestone"
+}

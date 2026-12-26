@@ -1,0 +1,26 @@
+{
+  "id": "traducoes",
+  "slug": "traducoes",
+  "type": "guias",
+  "title": "Instalar uma tradução",
+  "category": "Manutenção",
+  "summary": "Combine a edição brasileira com o mod original.",
+  "steps": [
+    "Anote a versão do original e compare com a versão alvo indicada pelo tradutor. Uma data recente não basta.",
+    "Com o jogo fechado e backup pronto, retire a tradução antiga para fora de Mods. Coloque o .package da nova em Mods conforme a ordem indicada pelo tradutor. Preserve o original.",
+    "Ative conteúdo personalizado, reinicie em português brasileiro e abra uma interação traduzida em uma partida de teste."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/how-to-install-mods-the-sims-4/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Se aparecer texto em inglês, confira o idioma, a versão e a presença de traduções repetidas."
+}

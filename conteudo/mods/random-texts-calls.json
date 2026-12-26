@@ -1,0 +1,29 @@
+{
+  "id": "random-texts-calls",
+  "slug": "random-texts-calls",
+  "type": "mods",
+  "title": "Random Texts & Calls",
+  "category": "Relacionamentos",
+  "summary": "Receba mensagens e telefonemas inesperados na vida do Sim.",
+  "steps": [
+    "Mantenha as chamadas disponíveis e deixe o tempo passar. Alguns eventos dependem de traços específicos. Confira possíveis conflitos com Unlisted Phone Number na página do autor."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/random-texts-calls"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "kuttoe",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {}
+}

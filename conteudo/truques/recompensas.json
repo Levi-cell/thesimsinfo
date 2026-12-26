@@ -1,0 +1,28 @@
+{
+  "id": "recompensas",
+  "slug": "recompensas",
+  "type": "truques",
+  "title": "Liberar objetos de carreira",
+  "category": "Construção",
+  "summary": "Decore com prêmios de profissões sem progredir na carreira.",
+  "steps": [
+    "Entre em Construção e localize o objeto de carreira que deseja comprar. Use o código e abra o catálogo de novo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta",
+  "command": "bb.ignoregameplayunlocksentitlement"
+}

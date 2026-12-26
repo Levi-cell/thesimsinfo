@@ -1,0 +1,25 @@
+{
+  "id": "kit-closet-iconico",
+  "slug": "kit-closet-iconico",
+  "type": "pacotes",
+  "title": "Kit Closet Icônico",
+  "category": "Kit",
+  "summary": "Renove o guarda-roupa com peças de moda marcantes.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

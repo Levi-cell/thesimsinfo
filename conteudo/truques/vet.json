@@ -1,0 +1,38 @@
+{
+  "id": "vet",
+  "slug": "vet",
+  "type": "truques",
+  "title": "Veterinária",
+  "category": "Habilidades",
+  "summary": "Ajuste a habilidade para diagnosticar e tratar animais.",
+  "steps": [
+    "Selecione o Sim que vai atender os animais. Escolha o nível e confira o painel de habilidades antes de começar a consulta."
+  ],
+  "keywords": [
+    "aumentar habilidade veterinária",
+    "veterinário"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [
+    "pets"
+  ],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/veterinarian-skill/",
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_veterinarian"
+}

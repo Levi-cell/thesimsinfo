@@ -1,0 +1,27 @@
+{
+  "id": "ilhas",
+  "slug": "ilhas",
+  "type": "pacotes",
+  "title": "Ilhas Tropicais",
+  "category": "Expansão",
+  "summary": "Explore as praias de Sulani e conheça sereias.",
+  "steps": [
+    "Procure Ilhas Tropicais na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Island Living"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

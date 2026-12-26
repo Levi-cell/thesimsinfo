@@ -1,0 +1,25 @@
+{
+  "id": "kit-itens-de-cozinha",
+  "slug": "kit-itens-de-cozinha",
+  "type": "pacotes",
+  "title": "Kit Itens de Cozinha",
+  "category": "Kit",
+  "summary": "Complete bancadas com pequenos utensílios de cozinha.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

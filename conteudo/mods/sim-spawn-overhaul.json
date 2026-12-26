@@ -1,0 +1,29 @@
+{
+  "id": "sim-spawn-overhaul",
+  "slug": "sim-spawn-overhaul",
+  "type": "mods",
+  "title": "Sim Spawn Overhaul",
+  "category": "Vizinhança",
+  "summary": "Configure como o jogo escolhe os Sims que aparecem na rua e nos lotes.",
+  "steps": [
+    "Após testingcheats true, use Shift e clique na caixa de correio. Em Lotharihoe Mod Settings, escolha Sim Spawn Overhaul e ajuste os pedestres. Teste antes de combinar com outros filtros de NPCs."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/sim-spawn-overhaul"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "lotharihoe",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {}
+}

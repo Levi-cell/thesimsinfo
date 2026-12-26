@@ -1,0 +1,40 @@
+{
+  "id": "smarter-phone-use",
+  "slug": "smarter-phone-use",
+  "type": "mods",
+  "title": "Smarter Phone Use",
+  "category": "Autonomia",
+  "summary": "Reduza as vezes que os Sims pegam o celular enquanto caminham.",
+  "steps": [
+    "Deixe a autonomia ligada e observe o trajeto a pé. Adolescentes e Sims geeks ainda podem mexer no telefone."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/smarter-phone-use"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "2.2.1",
+  "requirementsKnown": true,
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "translation": null,
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "2.2.1",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/smarter-phone-use",
+      "platform": "ambos"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sunrise",
+  "slug": "sunrise",
+  "type": "mods",
+  "title": "Sunrise",
+  "category": "Casa",
+  "summary": "Programe um despertador para seu Sim acordar no horário escolhido.",
+  "steps": [
+    "Procure o relógio de madeira de Sunrise na Construção. Coloque-o no quarto e defina o próximo alarme antes de dormir."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [
+    "escola"
+  ],
+  "sources": [
+    "https://lot51.cc/mods/sunrise"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.4",
+  "requirementsKnown": true,
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "translation": null,
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.4",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/sunrise",
+      "platform": "ambos"
+    }
+  ]
+}

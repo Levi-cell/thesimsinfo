@@ -1,0 +1,26 @@
+{
+  "id": "evoluir",
+  "slug": "evoluir",
+  "type": "truques",
+  "title": "Evoluir plantas",
+  "category": "Jardinagem",
+  "summary": "Melhore a qualidade da próxima colheita.",
+  "steps": [
+    "Regue e cuide da planta até aparecerem brilhos. Escolha Evoluir e confira a qualidade com o cursor."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

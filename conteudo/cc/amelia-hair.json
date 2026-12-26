@@ -1,0 +1,33 @@
+{
+  "id": "amelia-hair",
+  "slug": "amelia-hair",
+  "type": "cc",
+  "title": "Amelia Hair",
+  "category": "Cabelo",
+  "summary": "Penteado com coque pequeno e duas opções para as mechas laterais.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Busque a miniatura personalizada de Amelia e compare a versão com mechas com a versão sem mechas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/amelia-hair"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "RavenSim",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

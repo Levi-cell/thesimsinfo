@@ -1,0 +1,26 @@
+{
+  "id": "sementes",
+  "slug": "sementes",
+  "type": "truques",
+  "title": "Comprar sementes",
+  "category": "Jardinagem",
+  "summary": "Comece uma horta pelo computador ou vaso.",
+  "steps": [
+    "Selecione Comprar Sementes no computador ou na jardineira e confirme a quantidade. Procure o pacote no inventário."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

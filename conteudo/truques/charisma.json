@@ -1,0 +1,36 @@
+{
+  "id": "charisma",
+  "slug": "charisma",
+  "type": "truques",
+  "title": "Carisma",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Carisma do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Treine um discurso no espelho e experimente novas interações sociais."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "charisma",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/charisma-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_charisma"
+}

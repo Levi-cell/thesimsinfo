@@ -1,0 +1,40 @@
+{
+  "id": "suite-life",
+  "slug": "suite-life",
+  "type": "mods",
+  "title": "Suite Life",
+  "category": "Viagens",
+  "summary": "Monte uma pousada ou tire férias em um hotel com serviço de quarto.",
+  "steps": [
+    "Instale também uma das opções indicadas pelo autor, Universal Venue List de Basemental ou Venue Changes de Zerbu. Procure #lot51hotels na Galeria para encontrar construções preparadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/suite-life"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.11",
+  "requirementsKnown": false,
+  "dependencies": {
+    "core-library": "1.38"
+  },
+  "translation": null,
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.11",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/suite-life",
+      "platform": "ambos"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "better-exceptions",
+  "slug": "better-exceptions",
+  "type": "mods",
+  "title": "Better Exceptions",
+  "category": "Manutenção",
+  "summary": "Investigue conflitos de mods, falhas na interface e roupas problemáticas.",
+  "steps": [
+    "Siga a estrutura de instalação do autor. Ao receber um alerta, consulte o relatório e teste os suspeitos em uma cópia do jogo. Um alerta sozinho não prova a causa."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/better-exceptions"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "TwistedMexi",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {}
+}

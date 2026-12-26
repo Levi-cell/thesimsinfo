@@ -1,0 +1,26 @@
+{
+  "id": "teleporte",
+  "slug": "teleporte",
+  "type": "truques",
+  "title": "Teletransportar um Sim",
+  "category": "Movimento",
+  "summary": "Chegue a outro ponto do lote sem caminhar.",
+  "steps": [
+    "Com o Sim ativo, use a interação especial no chão do destino e escolha Teletransportar para Cá."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada"
+}

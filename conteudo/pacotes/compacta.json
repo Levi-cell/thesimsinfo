@@ -1,0 +1,27 @@
+{
+  "id": "compacta",
+  "slug": "compacta",
+  "type": "pacotes",
+  "title": "Vida Compacta",
+  "category": "Coleção de objetos",
+  "summary": "Construa minicasas com móveis que economizam espaço.",
+  "steps": [
+    "Procure Vida Compacta na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Tiny Living"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/stuff-packs"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

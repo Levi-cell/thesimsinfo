@@ -1,0 +1,27 @@
+{
+  "id": "pets",
+  "slug": "pets",
+  "type": "pacotes",
+  "title": "Gatos e Cães",
+  "category": "Expansão",
+  "summary": "Cuide de animais e gerencie uma clínica em Brindleton Bay.",
+  "steps": [
+    "Procure Gatos e Cães na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Cats and Dogs"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

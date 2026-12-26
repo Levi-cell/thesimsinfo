@@ -1,0 +1,27 @@
+{
+  "id": "base",
+  "slug": "base",
+  "type": "pacotes",
+  "title": "The Sims 4",
+  "category": "Jogo base",
+  "summary": "Crie famílias, construa casas e explore Willow Creek e Oasis Springs.",
+  "steps": [
+    "Procure The Sims 4 na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Base Game"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

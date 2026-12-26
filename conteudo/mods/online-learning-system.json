@@ -1,0 +1,31 @@
+{
+  "id": "online-learning-system",
+  "slug": "online-learning-system",
+  "type": "mods",
+  "title": "Online Learning System",
+  "category": "Habilidades",
+  "summary": "Estude habilidades sem sair de casa.",
+  "steps": [
+    "No computador, abra o menu de aprendizado online e escolha a matéria. Confira o ganho de habilidade durante a aula."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/online-learning-system"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "LittleMsSam",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {
+    "xml-injector": null
+  }
+}

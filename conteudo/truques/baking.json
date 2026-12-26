@@ -1,0 +1,38 @@
+{
+  "id": "baking",
+  "slug": "baking",
+  "type": "truques",
+  "title": "Confeitaria",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Confeitaria do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Confira as receitas doces e salgadas disponíveis na cozinha."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "baking",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [
+    "trabalho"
+  ],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/baking-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_baking"
+}

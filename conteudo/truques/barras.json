@@ -1,0 +1,28 @@
+{
+  "id": "barras",
+  "slug": "barras",
+  "type": "truques",
+  "title": "Preencher necessidades",
+  "category": "Necessidades",
+  "summary": "Recupere as barras do Sim ativo de uma só vez.",
+  "steps": [
+    "Selecione o Sim que precisa descansar ou comer. Execute o comando e confira as barras no painel de necessidades."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "sims.fill_all_commodities"
+}

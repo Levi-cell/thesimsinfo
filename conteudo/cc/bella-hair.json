@@ -1,0 +1,33 @@
+{
+  "id": "bella-hair",
+  "slug": "bella-hair",
+  "type": "cc",
+  "title": "Bella Hair",
+  "category": "Cabelo",
+  "summary": "Use um penteado com cores extras e opções no estilo Maxis Match.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Instale o arquivo principal antes das amostras extras. Confira as cores no painel de cabelo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/bella-hair"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "miikocc",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "O arquivo principal é necessário para as cores extras.",
+  "style": "Maxis Match",
+  "recolor": null
+}

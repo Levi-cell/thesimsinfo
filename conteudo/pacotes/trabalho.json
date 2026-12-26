@@ -1,0 +1,27 @@
+{
+  "id": "trabalho",
+  "slug": "trabalho",
+  "type": "pacotes",
+  "title": "Ao Trabalho",
+  "category": "Expansão",
+  "summary": "Abra uma loja em Magnolia Promenade ou acompanhe carreiras ativas.",
+  "steps": [
+    "Procure Ao Trabalho na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Get to Work"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

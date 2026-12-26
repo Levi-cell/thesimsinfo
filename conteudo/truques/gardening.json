@@ -1,0 +1,36 @@
+{
+  "id": "gardening",
+  "slug": "gardening",
+  "type": "truques",
+  "title": "Jardinagem",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Jardinagem do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Selecione uma planta e confira quais cuidados já pode aplicar."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "gardening",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_gardening"
+}

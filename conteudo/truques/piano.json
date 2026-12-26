@@ -1,0 +1,36 @@
+{
+  "id": "piano",
+  "slug": "piano",
+  "type": "truques",
+  "title": "Piano",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Piano do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Toque uma peça no piano e confira o repertório disponível."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "piano",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/piano-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    10
+  ],
+  "command": "stats.set_skill_level major_piano"
+}

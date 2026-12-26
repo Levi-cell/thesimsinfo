@@ -1,0 +1,31 @@
+{
+  "id": "personal-objects-computer-tablets-more",
+  "slug": "personal-objects-computer-tablets-more",
+  "type": "mods",
+  "title": "Personal Objects",
+  "category": "Casa",
+  "summary": "Reserve um computador ou tablet para um Sim específico.",
+  "steps": [
+    "Selecione o dono do aparelho e clique no objeto para reivindicá-lo. Confira quem tem permissão de uso antes de testar com outro morador."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/personal-objects-computer-tablets-more"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "LittleMsSam",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {
+    "xml-injector": null
+  }
+}

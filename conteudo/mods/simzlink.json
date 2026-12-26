@@ -1,0 +1,40 @@
+{
+  "id": "simzlink",
+  "slug": "simzlink",
+  "type": "mods",
+  "title": "Simzlink",
+  "category": "Casa",
+  "summary": "Contrate internet, TV e música para sua casa virtual.",
+  "steps": [
+    "Instale o roteador e ative um plano dentro do jogo. Confira o alcance no computador. Acesso à TV e música exige assinaturas separadas dentro da partida."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/simzlink"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.10.5",
+  "requirementsKnown": true,
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "translation": null,
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.10.5",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/simzlink",
+      "platform": "ambos"
+    }
+  ]
+}

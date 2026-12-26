@@ -1,0 +1,38 @@
+{
+  "id": "dancing",
+  "slug": "dancing",
+  "type": "truques",
+  "title": "Dança",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Dança do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Ligue o som e experimente passos na pista de dança."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "dancing",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [
+    "galera"
+  ],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/dancing-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    5
+  ],
+  "command": "stats.set_skill_level minor_dancing"
+}

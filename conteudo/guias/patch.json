@@ -1,0 +1,26 @@
+{
+  "id": "patch",
+  "slug": "patch",
+  "type": "guias",
+  "title": "Atualizar depois de um patch",
+  "category": "Manutenção",
+  "summary": "Revise seus mods quando mudar a versão do jogo.",
+  "steps": [
+    "Faça uma cópia antes de atualizar. Registre em Minha coleção o número exibido no menu principal.",
+    "Confira Meus mods e as páginas dos autores. Com o jogo fechado, guarde os arquivos antigos fora de Mods e instale só as versões verificadas junto das bibliotecas.",
+    "O jogo pode desativar modificações. Teste primeiro sem elas em um jogo novo. Reative nas opções, reinicie e teste numa cópia sem gravar por cima da original."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/mods-and-the-sims-4-game-updates/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Se surgirem erros, saia sem salvar e isole o conflito. Não salve uma família que perdeu itens."
+}

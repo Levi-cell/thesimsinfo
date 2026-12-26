@@ -1,0 +1,40 @@
+{
+  "id": "telephone",
+  "slug": "telephone",
+  "type": "mods",
+  "title": "Plum Telephone Company",
+  "category": "Casa",
+  "summary": "Troque o celular pelo telefone fixo e receba ligações da família.",
+  "steps": [
+    "Instale o telefone numa bancada e confira a caixa de serviço. Faça uma chamada com um Sim adolescente ou mais velho."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/telephone"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.0.4",
+  "requirementsKnown": true,
+  "dependencies": {
+    "core-library": "1.40.1"
+  },
+  "translation": null,
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.0.4",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/telephone",
+      "platform": "ambos"
+    }
+  ]
+}

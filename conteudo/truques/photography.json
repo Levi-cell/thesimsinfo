@@ -1,0 +1,36 @@
+{
+  "id": "photography",
+  "slug": "photography",
+  "type": "truques",
+  "title": "Fotografia",
+  "category": "Habilidades",
+  "summary": "Ajuste o nível de Fotografia do Sim selecionado.",
+  "steps": [
+    "Selecione o Sim no modo Simulação e abra o painel de habilidades.",
+    "Depois de usar o comando, verifique o nível no painel. Use a câmera ou o celular para comparar a qualidade das fotos."
+  ],
+  "keywords": [
+    "aumentar habilidade",
+    "photography",
+    "nível"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/photography-skill/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "limits": [
+    1,
+    5
+  ],
+  "command": "stats.set_skill_level major_photography"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "visual",
+  "slug": "visual",
+  "type": "truques",
+  "title": "Reabrir a edição completa",
+  "category": "Aparência",
+  "summary": "Volte ao Criar um Sim com mais opções.",
+  "steps": [
+    "Com a edição completa ativada, use a interação especial no Sim e escolha a opção de modificar no Criar um Sim. Confira as mudanças antes de confirmar."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "cas.fulleditmode"
+}

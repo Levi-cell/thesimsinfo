@@ -1,0 +1,24 @@
+{
+  "id": "escala",
+  "slug": "escala",
+  "type": "truques",
+  "title": "Redimensionar objetos",
+  "category": "Construção",
+  "summary": "Aumente ou diminua uma peça nos consoles sem digitar.",
+  "steps": [
+    "Em Construção, selecione a peça. No PlayStation, segure L2 e R2. No Xbox, LT e RT. Use o direcional para cima ou para baixo e inverta para desfazer. Teste a interação."
+  ],
+  "keywords": [],
+  "platforms": [
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

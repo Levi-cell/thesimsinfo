@@ -1,0 +1,28 @@
+{
+  "id": "mortalidade",
+  "slug": "mortalidade",
+  "type": "truques",
+  "title": "Alternar a mortalidade",
+  "category": "Morte",
+  "summary": "Controle a possibilidade de morte durante uma cena.",
+  "steps": [
+    "Use em uma cópia da partida. Para reativar a morte, substitua false por true. Esse comando não ressuscita Sims."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "death.toggle false"
+}

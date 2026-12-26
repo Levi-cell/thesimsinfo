@@ -1,0 +1,33 @@
+{
+  "id": "juliette-hair",
+  "slug": "juliette-hair",
+  "type": "cc",
+  "title": "Juliette Hair",
+  "category": "Cabelo",
+  "summary": "Cabelo longo ondulado com uma trança lateral.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Filtre os cabelos longos e experimente o penteado com e sem chapéu."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/juliette-hair"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "arethabee",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

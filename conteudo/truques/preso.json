@@ -1,0 +1,26 @@
+{
+  "id": "preso",
+  "slug": "preso",
+  "type": "truques",
+  "title": "Destravar um Sim",
+  "category": "Necessidades",
+  "summary": "Redefina um personagem que não consegue se mover.",
+  "steps": [
+    "Abra a barra e substitua os dois nomes do exemplo resetSim Ana Silva pelo nome e sobrenome do Sim travado. Confirme e tente caminhar até outro ponto do lote."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada"
+}

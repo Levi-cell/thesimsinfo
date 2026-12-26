@@ -1,0 +1,42 @@
+{
+  "id": "free-range",
+  "slug": "free-range",
+  "type": "mods",
+  "title": "Free-Range",
+  "category": "Animais",
+  "summary": "Deixe vacas e lhamas circularem pela fazenda sem depender do estábulo padrão.",
+  "steps": [
+    "Faça uma cópia do lote com seus animais. Procure os itens de Free-Range na Construção e prepare uma área com alimento e espaço livre antes de adicionar novos animais."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [
+    "campo"
+  ],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/free-range"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.8.2",
+  "requirementsKnown": true,
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "translation": null,
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.8.2",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/free-range",
+      "platform": "ambos"
+    }
+  ]
+}

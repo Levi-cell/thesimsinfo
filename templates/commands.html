@@ -1,0 +1,16 @@
+<section class="console">
+  {% if item.activation == "Avançada" or item.id == "ativar" %}
+    <b>Primeiro, ative os truques</b>
+    <div class="snippet"><code>testingcheats true</code><button class="js" data-copy="testingcheats true">Copiar</button></div>
+  {% endif %}
+  {% if item.command %}
+    {% if item.limits %}
+      <label class="js">Nível de {{ item.title }}
+        <input type="number" id="level" min="{{ item.limits.0 }}" max="{{ item.limits.1 }}" step="1" value="{% if item.limits.1 == 10 %}7{% else %}3{% endif %}" inputmode="numeric" required>
+      </label>
+      <noscript>Troque o último número pelo nível desejado, de {{ item.limits.0 }} a {{ item.limits.1 }}.</noscript>
+    {% else %}<b>Comando no jogo</b>{% endif %}
+    <div class="snippet"><code id="result" aria-live="polite">{{ default_command }}</code><button class="js" id="copyCommand" data-copy="{{ default_command }}">Copiar</button></div>
+  {% endif %}
+  <a href="#instrucoes">Onde digitar?</a>
+</section>

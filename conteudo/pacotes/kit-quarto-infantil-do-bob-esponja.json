@@ -1,0 +1,25 @@
+{
+  "id": "kit-quarto-infantil-do-bob-esponja",
+  "slug": "kit-quarto-infantil-do-bob-esponja",
+  "type": "pacotes",
+  "title": "Kit Quarto Infantil do Bob Esponja",
+  "category": "Kit",
+  "summary": "Adicione peças temáticas ao quarto das crianças.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

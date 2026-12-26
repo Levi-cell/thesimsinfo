@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if section %}{{ title }} · Modoteca{% else %}Modoteca · Guia para The Sims 4{% endif %}</title>
+<meta name="description" content="{{ item.summary|default:'Descubra truques, mods, pacotes e conteúdo personalizado para The Sims 4. Monte sua coleção e confira os requisitos em português.' }}">
+
+<link rel="icon" href="/static/logo.svg"><link rel="stylesheet" href="/static/site.css"><link rel="stylesheet" href="/static/experience.css">
+{{ data|json_script:"index" }}{% if section == "colecao" %}{{ versions|json_script:"releases" }}{% endif %}<script type="module" src="/static/app.mjs"></script>
+</head><body data-page="{{ section }}">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header><div class="wrap top">
+<a class="brand" href="/"><img width="40" height="40" src="/static/logo.svg" alt="">Modoteca</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<nav id="nav"><a href="/" {% if not section %}aria-current="page"{% endif %}>Início</a>
+{% for k,t in types.items %}<a href="/{{ k }}/" {% if section == k %}aria-current="page"{% endif %}>{% if k == 'cc' %}CC{% else %}{{ t }}{% endif %}</a>{% endfor %}</nav>
+<a class="button shelf" aria-label="Minha coleção" href="/colecao/">{% include "icon.html" with icon="colecao" %} <span>Minha coleção</span></a>
+<button id="theme" class="js plain" aria-label="Tema automático" title="Tema automático">{% include "icon.html" with icon="theme" %}</button>
+</div></header>
+<main id="main" class="wrap">
+<div id="status" role="status"></div>
+<div id="storage" role="alert"></div>
+<noscript>Ative JavaScript para pesquisar e salvar. Explore as categorias e os guias pelos links.</noscript>
+{% if item %}{% include "detail.html" %}
+{% elif not section %}
+<section class="hero"><div class="intro"><small>GUIA INDEPENDENTE • THE SIMS 4</small>
+<h1>O que você quer<br> fazer no jogo?</h1>
+{% include "search.html" %}
+<div class="examples"><a href="/buscar/?q=quero+deixar+meu+Sim+rico">Deixar meu Sim rico</a><a href="/buscar/?q=mods+de+gravidez+em+português">Mods de gravidez</a><a href="/buscar/?q=construir+sem+limitações">Construir sem limites</a></div></div>
+<img class="island" src="/static/ilha.svg" alt=""></section>
+<div class="line heading"><h2>Explore por categoria</h2><a href="/buscar/">Ver tudo ({{ total }}) →</a></div>
+<div class="tiles">{% for k,t,n in nav %}<a class="tile {{ k }}" href="/{{ k }}/">{% include "icon.html" with icon=k %}<b>{{ t }}</b><span>{{ n }} ite{{ n|pluralize:"m,ns" }}</span></a>{% endfor %}<a class="tile colecao" href="/colecao/">{% include "icon.html" with icon="colecao" %}<b>Minha coleção</b><span>Organizar itens</span></a></div>
+<div class="line heading"><h2>Para começar</h2><a href="/guias/">Todos os guias →</a></div>
+{% include "cards.html" %}
+<aside class="tip"><div><h2>O jogo atualizou?</h2><p>Uma nova versão pode desativar seus mods. Confira o que fazer antes de abrir sua partida principal.</p></div><a class="button" href="/guias/patch/">Revisar meus mods →</a></aside>
+{% elif section == "sobre" %}
+<article><h1>{{ title }}</h1><p>Guia independente e gratuito. Conferimos documentos da EA e páginas dos criadores. A data de revisão indica consulta, não teste no jogo. Uma edição publicada não garante funcionamento. Os exemplos de comandos são recursos nativos descritos nos guias da EA. A página de cada item indica as referências usadas.</p>
+<p>Um pacote adicional é um DLC. Conteúdo personalizado (CC) inclui roupas e móveis. A malha original (mesh) dá forma ao objeto e uma recoloração pode precisar dela. Uma dependência é outro arquivo necessário. A versão é o número do jogo e muda com cada atualização (patch).</p>
+<p>Sem contas, rastreadores ou leitura da pasta do jogo. Pesquisas ficam na URL pública e podem aparecer no histórico. As preferências usam armazenamento local. Em <a href="/colecao/">Minha coleção</a> você pode exportar, importar e apagar os dados. Links de terceiros seguem suas próprias políticas.</p><p>Os links de download levam a sites externos. Se algum destino tiver mudado, pesquise pelo título na página do criador e confira a versão antes de instalar.</p></article>
+{% elif section == "erro" %}<h1>{{ title }}</h1><a href="/buscar/">Explorar catálogo</a>
+{% else %}
+<a class="crumb" href="/">Início</a><h1>{{ title }}</h1>
+{% if section == "colecao" %}{% include "collection.html" %}{% else %}{% include "filters.html" %}{% endif %}
+{% include "cards.html" %}
+{% endif %}
+</main>
+<footer><div class="wrap"><a href="/sobre/">Sobre e privacidade</a><p>Este site não é endossado pela EA ou seus licenciadores, nem afiliado a eles.</p></div></footer>
+<dialog id="notice"><h2>Salvar neste navegador?</h2><p>As escolhas ficam só neste navegador e podem sumir ao limpar os dados ou fechar uma sessão privada. Exporte uma cópia em Minha coleção.</p><form method="dialog"><button value="no">Cancelar</button> <button class="primary" value="yes">Continuar</button></form></dialog>
+</body></html>

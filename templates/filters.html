@@ -1,0 +1,10 @@
+{% include "search.html" %}
+<details class="js filters" open><summary>Filtros</summary><div class="options">
+<label>Categoria<select id="cat"><option value="">Todas</option>{% for c in categories %}<option>{{ c }}</option>{% endfor %}</select></label>
+<label>Plataforma<select id="platform"><option value="">Todas</option>{% for p in platforms %}<option>{{ p }}</option>{% endfor %}</select></label>
+{% if section != "pacotes" %}<label>Pacote<select id="pack"><option value="">Todos</option>{% for p in packs %}<option value="{{ p.id }}">{% if p.id == "base" %}Só jogo base{% else %}{{ p.title }}{% endif %}</option>{% endfor %}</select></label>
+<label><input type="checkbox" id="mine"> Só meus pacotes</label>{% endif %}
+{% if authors %}<label>Criador<select id="author"><option value="">Todos</option>{% for a in authors %}<option>{{ a }}</option>{% endfor %}</select></label>
+<label>Revisão<select id="review"><option value="">Todas</option><option>Confirmado pelo criador</option><option>Incompatibilidade informada</option><option>Aguardando verificação</option><option>Sem informação</option></select></label>
+<label><input type="checkbox" id="pt"> Tradução PT-BR</label>{% endif %}</div></details>
+<div class="line js"><p id="count" aria-live="polite"></p><button id="reset">Limpar filtros</button></div><div id="chips"></div>

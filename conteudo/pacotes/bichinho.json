@@ -1,0 +1,27 @@
+{
+  "id": "bichinho",
+  "slug": "bichinho",
+  "type": "pacotes",
+  "title": "Meu Primeiro Bichinho",
+  "category": "Coleção de objetos",
+  "summary": "Cuide de pequenos roedores. Algumas peças também usam Gatos e Cães.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [
+    "pets"
+  ],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/stuff-packs"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

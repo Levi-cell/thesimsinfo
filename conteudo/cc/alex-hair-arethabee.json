@@ -1,0 +1,33 @@
+{
+  "id": "alex-hair-arethabee",
+  "slug": "alex-hair-arethabee",
+  "type": "cc",
+  "title": "Alex Hair",
+  "category": "Cabelo",
+  "summary": "Cabelo liso na altura dos ombros com presilhas separadas.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Selecione o cabelo e procure as presilhas na categoria de chapéus."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/alex-hair-arethabee"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "arethabee",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

@@ -1,0 +1,14 @@
+<p>Suas escolhas ficam apenas neste navegador e podem sumir ao limpar os dados ou encerrar uma janela privada. A lista é manual, sem leitura do jogo ou sincronização.</p>
+<div class="js">
+<div class="options"><label>Plataforma<select id="device"><option value="">Não informada</option>{% for p in platforms %}<option>{{ p }}</option>{% endfor %}</select></label>
+<label>Versão do jogo (número do menu inicial)<input maxlength="40" id="game" placeholder="Ex. 1.130.60"></label><button class="primary" id="save">Salvar perfil</button></div>
+<details><summary>Meus pacotes (DLCs, os conteúdos adicionais)</summary>
+<p>O jogo base já está incluído. Salve sem marcar extras se só tiver a versão básica.</p><label>Encontrar pacote<input id="findPack" type="search" placeholder="Ex. Gatos e Cães"></label><div class="packs">{% for x in packs %}{% if x.id != "base" %}{% ifchanged x.category %}<b>{{ x.category }}</b>{% endifchanged %}<label><input type="checkbox" value="{{ x.id }}"> {{ x.title }}</label>{% endif %}{% endfor %}</div><button id="savePacks">Salvar pacotes</button></details>
+<details><summary>Exportar, importar ou apagar</summary>
+<button id="export">Exportar JSON</button> <button id="clear">Apagar coleção e preferências</button>
+<p><label>Importar JSON (até 256 KiB)<input type="file" id="file" accept=".json"></label></p>
+<p role="status" id="preview"></p><div id="confirm" hidden><button id="merge">Mesclar</button> <button id="replace">Substituir</button></div></details>
+<h2>Minhas listas</h2>
+<div class="options"><label>Mostrar<select id="list"><option value="mods">Meus mods</option><option value="favorites">Favoritos</option><option value="wish">Quero testar</option></select></label><button id="new">Criar lista</button><button id="dropList" hidden>Excluir lista</button></div>
+<p id="profile"></p><div class="box" id="patchNote" hidden></div><p>Após uma atualização (patch), faça <a href="/guias/backup/">uma cópia de segurança</a> antes de testar. Abra a ficha para registrar a versão instalada.</p>
+</div>

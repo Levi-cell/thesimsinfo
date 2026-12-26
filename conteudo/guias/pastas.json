@@ -1,0 +1,26 @@
+{
+  "id": "pastas",
+  "slug": "pastas",
+  "type": "guias",
+  "title": "Encontrar a pasta do jogo",
+  "category": "Manutenção",
+  "summary": "Descubra qual pasta de documentos está realmente em uso.",
+  "steps": [
+    "No Windows, abra Documentos no Explorador. No Mac, abra Documentos no Finder. Procure Electronic Arts e depois The Sims 4.",
+    "Se houver duplicatas, confira Documentos também em OneDrive ou iCloud Drive. Espere a sincronização acabar.",
+    "Abra e feche o jogo. Compare a data de Options.ini nas pastas e confira se saves contém suas partidas recentes."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/backing-up-and-resetting-the-sims-4/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Não misture pastas. Confira se iniciou com o mesmo usuário e se os arquivos estão disponíveis offline."
+}

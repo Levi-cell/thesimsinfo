@@ -1,0 +1,28 @@
+{
+  "id": "ocultos",
+  "slug": "ocultos",
+  "type": "truques",
+  "title": "Exibir objetos ocultos",
+  "category": "Construção",
+  "summary": "Encontre itens de cenário fora do catálogo comum.",
+  "steps": [
+    "Entre no modo Construção, execute o código e pesquise por depuração no catálogo de compra. Alguns objetos são apenas decorativos."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta",
+  "command": "bb.showhiddenobjects"
+}

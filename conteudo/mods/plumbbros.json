@@ -1,0 +1,42 @@
+{
+  "id": "plumbbros",
+  "slug": "plumbbros",
+  "type": "mods",
+  "title": "PlumbBros",
+  "category": "Casa",
+  "summary": "Instale ar-condicionado e aquecimento para controlar a temperatura da casa.",
+  "steps": [
+    "Ative a variação de temperatura. No catálogo, procure PlumbBros e coloque a unidade condensadora do lado de fora junto à parede, com um lado livre. Teste os controles de temperatura."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [
+    "estacoes"
+  ],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/plumbbros"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "2.4",
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "2.4",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/plumbbros",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

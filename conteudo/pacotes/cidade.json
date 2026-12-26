@@ -1,0 +1,27 @@
+{
+  "id": "cidade",
+  "slug": "cidade",
+  "type": "pacotes",
+  "title": "Vida na Cidade",
+  "category": "Expansão",
+  "summary": "Viva em apartamentos e visite festivais em San Myshuno.",
+  "steps": [
+    "Procure Vida na Cidade na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "City Living"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

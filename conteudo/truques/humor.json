@@ -1,0 +1,28 @@
+{
+  "id": "humor",
+  "slug": "humor",
+  "type": "truques",
+  "title": "Voltar ao humor neutro",
+  "category": "Emoções",
+  "summary": "Remova modificadores de humor do Sim ativo.",
+  "steps": [
+    "Observe os modificadores do Sim selecionado antes e depois. O comando pode não surtir efeito em versões recentes. O ambiente também pode gerar novos modificadores."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "sims.remove_all_buffs"
+}

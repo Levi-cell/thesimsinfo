@@ -1,0 +1,27 @@
+{
+  "id": "morte",
+  "slug": "morte",
+  "type": "pacotes",
+  "title": "Pé na Cova",
+  "category": "Expansão",
+  "summary": "Explore o luto e a vida após a morte em Ravenwood.",
+  "steps": [
+    "Procure Pé na Cova na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Life and Death"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

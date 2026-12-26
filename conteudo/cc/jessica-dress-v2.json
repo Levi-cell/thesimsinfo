@@ -1,0 +1,33 @@
+{
+  "id": "jessica-dress-v2",
+  "slug": "jessica-dress-v2",
+  "type": "cc",
+  "title": "Jessica Dress v2",
+  "category": "Roupa",
+  "summary": "Vista seu Sim com um vestido em estampas ou cores lisas.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Em corpo inteiro, abra os vestidos e compare as 13 variações disponíveis."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/jessica-dress-v2"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "arethabee",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

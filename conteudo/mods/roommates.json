@@ -1,0 +1,31 @@
+{
+  "id": "roommates",
+  "slug": "roommates",
+  "type": "mods",
+  "title": "Roommates",
+  "category": "Casa",
+  "summary": "Convide um colega para dividir seu lote residencial.",
+  "steps": [
+    "Abra o menu doméstico do computador ou telefone, procure LMS Roommates Service e escolha um Sim disponível. Prepare uma cama para a visita."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/roommates"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "LittleMsSam",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {
+    "xml-injector": null
+  }
+}

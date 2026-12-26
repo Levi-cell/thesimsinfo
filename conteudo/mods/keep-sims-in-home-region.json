@@ -1,0 +1,29 @@
+{
+  "id": "keep-sims-in-home-region",
+  "slug": "keep-sims-in-home-region",
+  "type": "mods",
+  "title": "Home Regions",
+  "category": "Vizinhança",
+  "summary": "Encontre moradores da região ao visitar um bairro.",
+  "steps": [
+    "Visite um espaço público e observe a origem dos pedestres. Para ajustar as exceções, siga os filtros de região do autor. Teste separadamente de outros mods que escolhem pedestres."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/keep-sims-in-home-region"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "kuttoe",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {}
+}

@@ -1,0 +1,10 @@
+<div class="grid" id="cards">
+{% for x in rows %}
+<article class="card {{ x.type }}" data-id="{{ x.id }}">
+<div class="line"><small>{% include "icon.html" with icon=x.type %} {{ x.label }} · {{ x.category }}</small><button class="js plain" data-fav="{{ x.id }}" aria-label="Favoritar {{ x.title }}">{% include "icon.html" with icon="heart" %}</button></div>
+<h3><a href="{{ x.url }}">{{ x.title }}</a></h3><p>{{ x.summary }}</p>
+{% if x.type != 'pacotes' %}<span class="req">{% if x.author %}{{ x.author }} · {% endif %}{{ x.platforms|join:" / " }}{% for pack in x.pack_names %} · {{ pack }}{% endfor %}{% if not x.required and x.requirementsKnown != False %} · Jogo base{% endif %}</span>{% endif %}
+<span class="comparison"></span>
+{% if x.command and not x.limits %}<div class="snippet"><code>{{ x.command }}</code><button class="js" data-copy="{{ x.command }}" aria-label="Copiar {{ x.command }}">Copiar</button></div>{% endif %}
+</article>{% endfor %}</div>
+<p id="empty" hidden>Nenhum item aqui. <a href="/buscar/">Explorar o catálogo sem filtros</a></p>

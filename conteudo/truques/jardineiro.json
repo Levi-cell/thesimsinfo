@@ -1,0 +1,26 @@
+{
+  "id": "jardineiro",
+  "slug": "jardineiro",
+  "type": "truques",
+  "title": "Contratar um jardineiro",
+  "category": "Jardinagem",
+  "summary": "Delegue regas e controle de pragas.",
+  "steps": [
+    "Use o telefone da família para contratar o serviço de jardinagem. Confira a visita e reserve dinheiro para o pagamento."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

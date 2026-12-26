@@ -1,0 +1,33 @@
+{
+  "id": "m-jewelry-ix",
+  "slug": "m-jewelry-ix",
+  "type": "cc",
+  "title": "M Jewelry IX",
+  "category": "Acessórios",
+  "summary": "Combine brincos com duas opções de tamanho de colar.",
+  "steps": [
+    "Abra o Criar um Sim e filtre por conteúdo personalizado.",
+    "Confira as categorias de brincos e colares separadamente. Compare os comprimentos com a roupa escolhida."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/create-a-sim/m-jewelry-ix"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "rustys_cc",
+  "history": [],
+  "dependencies": {},
+  "requirementsKnown": true,
+  "version": null,
+  "translation": null,
+  "mesh": "Confira os arquivos indicados pelo criador.",
+  "style": "Estilo não classificado",
+  "recolor": null
+}

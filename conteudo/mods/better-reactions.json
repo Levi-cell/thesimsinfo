@@ -1,0 +1,29 @@
+{
+  "id": "better-reactions",
+  "slug": "better-reactions",
+  "type": "mods",
+  "title": "Better Reactions",
+  "category": "Autonomia",
+  "summary": "Dê mais expressividade às reações de quem anda pela vizinhança.",
+  "steps": [
+    "Ative testingcheats true, segure Shift e clique na caixa de correio. Em Lotharihoe Mod Settings, abra Better Reactions e escolha quais reações manter."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/better-reactions"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "lotharihoe",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {}
+}

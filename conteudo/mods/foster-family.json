@@ -1,0 +1,33 @@
+{
+  "id": "foster-family",
+  "slug": "foster-family",
+  "type": "mods",
+  "title": "Foster Family",
+  "category": "Família",
+  "summary": "Acolha temporariamente crianças ou animais na sua casa.",
+  "steps": [
+    "Inscreva sua família na rede de acolhimento pelo telefone. Confira as opções de cuidados quando chegar uma chamada. A parte de animais requer Gatos e Cães."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [
+    "pets"
+  ],
+  "sources": [
+    "https://www.curseforge.com/sims4/mods/foster-family"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "LittleMsSam",
+  "version": null,
+  "history": [],
+  "translation": null,
+  "requirementsKnown": true,
+  "dependencies": {
+    "xml-injector": null
+  }
+}

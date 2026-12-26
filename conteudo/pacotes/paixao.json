@@ -1,0 +1,27 @@
+{
+  "id": "paixao",
+  "slug": "paixao",
+  "type": "pacotes",
+  "title": "Paixão à Vista",
+  "category": "Expansão",
+  "summary": "Planeje encontros em Ciudad Enamorada.",
+  "steps": [
+    "Procure Paixão à Vista na lista de conteúdos instalados do jogo. Marque apenas os conteúdos disponíveis neste aparelho em Minha coleção."
+  ],
+  "keywords": [
+    "Lovestruck"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

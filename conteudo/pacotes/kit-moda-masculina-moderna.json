@@ -1,0 +1,25 @@
+{
+  "id": "kit-moda-masculina-moderna",
+  "slug": "kit-moda-masculina-moderna",
+  "type": "pacotes",
+  "title": "Kit Moda Masculina Moderna",
+  "category": "Kit",
+  "summary": "Combine malhas com peças de alfaiataria e saias.",
+  "steps": [
+    "Confira a instalação no seu gerenciador de pacotes. Marque este kit em Minha coleção. No jogo, filtre pelo kit no modo Construção ou no Criar um Sim conforme o tipo de conteúdo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/buy/addon/the-sims-4-modern-menswear-kit"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

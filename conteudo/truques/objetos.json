@@ -1,0 +1,28 @@
+{
+  "id": "objetos",
+  "slug": "objetos",
+  "type": "truques",
+  "title": "Mover objetos livremente",
+  "category": "Construção",
+  "summary": "Construa sem limitações de posicionamento.",
+  "steps": [
+    "No modo Construção, mova uma peça para sobrepor a outra. Volte à Simulação e teste a passagem. Para desligar, use bb.moveobjects off."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Direta",
+  "command": "bb.moveobjects on"
+}

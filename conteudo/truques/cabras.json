@@ -1,0 +1,28 @@
+{
+  "id": "cabras",
+  "slug": "cabras",
+  "type": "truques",
+  "title": "Usar minicabras na horta",
+  "category": "Animais",
+  "summary": "Conte com animais para controlar ervas e insetos.",
+  "steps": [
+    "Leve minicabras e ovelhas até uma área acessível da plantação. Observe as ervas e as pragas durante o pastoreio."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [
+    "cavalos"
+  ],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

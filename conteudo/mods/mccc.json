@@ -1,0 +1,52 @@
+{
+  "id": "mccc",
+  "slug": "mccc",
+  "type": "mods",
+  "title": "MC Command Center",
+  "category": "Família",
+  "summary": "Gerencie casamentos e gravidez de outras famílias com o módulo MC Pregnancy.",
+  "steps": [
+    "Mantenha o script principal e MC Pregnancy juntos em Mods/MCCC. Ao atualizar, preserve os arquivos de configuração .cfg.",
+    "Clique no computador do Sim e procure MC Command Center e depois MC Pregnancy. Confira os ajustes de população antes de deixar o tempo correr."
+  ],
+  "keywords": [
+    "MCCC"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://deaderpool-mccc.com/downloads.html",
+    "https://deaderpool-mccc.com/installation.html",
+    "https://deaderpool-mccc.com/mcpregnancy.html",
+    "https://deaderpool-mccc.com/search.html"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Deaderpool",
+  "version": "2026.6.0",
+  "dependencies": {},
+  "history": [
+    {
+      "game": "1.130.87.1020",
+      "version": "2026.6.0",
+      "date": "2026-12-26",
+      "url": "https://deaderpool-mccc.com/downloads.html",
+      "status": "ok",
+      "platform": "Windows"
+    },
+    {
+      "game": "1.130.87.1220",
+      "version": "2026.6.0",
+      "date": "2026-12-26",
+      "url": "https://deaderpool-mccc.com/downloads.html",
+      "status": "ok",
+      "platform": "macOS"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

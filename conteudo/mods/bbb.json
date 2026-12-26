@@ -1,0 +1,30 @@
+{
+  "id": "bbb",
+  "slug": "bbb",
+  "type": "mods",
+  "title": "Better BuildBuy",
+  "category": "Construção",
+  "summary": "Organize objetos ocultos e use filtros e favoritos no catálogo.",
+  "steps": [
+    "Na seção Better BuildBuy, siga Download e leia as instruções do post. Coloque a pasta tmex-BetterBuildBuy diretamente em Mods.",
+    "Abra o Modo Construção e confira os filtros extras do catálogo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://twistedmexi.com/Mods/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "TwistedMexi",
+  "version": null,
+  "dependencies": {},
+  "history": [],
+  "translation": null,
+  "requirementsKnown": false
+}

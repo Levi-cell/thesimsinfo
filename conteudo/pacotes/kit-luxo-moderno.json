@@ -1,0 +1,25 @@
+{
+  "id": "kit-luxo-moderno",
+  "slug": "kit-luxo-moderno",
+  "type": "pacotes",
+  "title": "Kit Luxo Moderno",
+  "category": "Kit",
+  "summary": "Combine móveis luxuosos e detalhes metálicos em um quarto.",
+  "steps": [
+    "Confira a instalação no seu gerenciador de pacotes. Marque este kit em Minha coleção. No jogo, filtre pelo kit no modo Construção ou no Criar um Sim conforme o tipo de conteúdo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/buy/addon/the-sims-4-modern-luxe"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

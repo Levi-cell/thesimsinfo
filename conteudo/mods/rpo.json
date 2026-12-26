@@ -1,0 +1,42 @@
+{
+  "id": "rpo",
+  "slug": "rpo",
+  "type": "mods",
+  "title": "Relationship & Pregnancy Overhaul",
+  "category": "Família",
+  "summary": "Escolha como seu Sim se sente sobre ter filhos e acompanhe as reações à gravidez.",
+  "steps": [
+    "Na página de Lumpinou, siga o download da coleção. Separe o módulo 1 de preferências familiares e os dois arquivos do núcleo M0 do RPO, diferentes da biblioteca de Lot 51.",
+    "Instale juntos. Clique no Sim e procure o menu de RPO para consultar as preferências sobre filhos. Verifique se os textos aparecem em português antes de salvar."
+  ],
+  "keywords": [
+    "RPO",
+    "bebê",
+    "gestação"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lumpinoumods.com/woohoo-wellness-and-pregnancy-overhaul/",
+    "https://lumpinoumods.com/2022/12/21/rpo-core-library-general-info/",
+    "https://www.curseforge.com/sims4/translations/pt-br-translation-relationship-pregnancy-overhaul"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lumpinou",
+  "version": "2.986",
+  "dependencies": {},
+  "history": [],
+  "translation": {
+    "author": "Naomyn",
+    "target": "2.986",
+    "version": "2.986",
+    "url": "https://www.curseforge.com/sims4/translations/pt-br-translation-relationship-pregnancy-overhaul"
+  },
+  "requirementsKnown": false,
+  "note": "Recorte da edição indicada pela tradução. Confira os pacotes e a versão do original no download de cada módulo."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "romantico",
+  "slug": "romantico",
+  "type": "pacotes",
+  "title": "Jardim Romântico",
+  "category": "Coleção de objetos",
+  "summary": "Crie um jardim com fontes e o poço dos desejos.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/stuff-packs"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

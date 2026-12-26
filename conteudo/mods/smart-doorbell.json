@@ -1,0 +1,40 @@
+{
+  "id": "smart-doorbell",
+  "slug": "smart-doorbell",
+  "type": "mods",
+  "title": "Ding & Ditch Smart Doorbell",
+  "category": "Casa",
+  "summary": "Receba avisos de visitas e entregas com uma campainha.",
+  "steps": [
+    "Procure Ding & Ditch no catálogo e instale ao lado da entrada. Teste a detecção com uma visita. Se voltarem a bater, confira se a campainha quebrou."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/smart-doorbell"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "3.2.3",
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "3.2.3",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/smart-doorbell",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

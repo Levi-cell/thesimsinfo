@@ -1,0 +1,28 @@
+{
+  "id": "familia",
+  "slug": "familia",
+  "type": "truques",
+  "title": "Cuidar de toda a família",
+  "category": "Necessidades",
+  "summary": "Preencha as necessidades de todos da casa.",
+  "steps": [
+    "Abra a família, execute o comando e confira as barras de necessidades de cada morador."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats",
+    "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada",
+  "command": "stats.fill_all_commodities_household"
+}

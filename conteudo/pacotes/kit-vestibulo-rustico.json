@@ -1,0 +1,25 @@
+{
+  "id": "kit-vestibulo-rustico",
+  "slug": "kit-vestibulo-rustico",
+  "type": "pacotes",
+  "title": "Kit Vestíbulo Rústico",
+  "category": "Kit",
+  "summary": "Organize casacos, sapatos e acessórios na entrada de casa.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

@@ -1,0 +1,40 @@
+{
+  "id": "fashion-authority",
+  "slug": "fashion-authority",
+  "type": "mods",
+  "title": "Fashion Authority",
+  "category": "Roupas",
+  "summary": "Defina uniformes para profissões e ocasiões.",
+  "steps": [
+    "Escolha um Sim criança ou mais velho. Em Fashion Authority, use Create Thread, selecione a carreira e confira o uniforme no próximo turno."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/fashion-authority"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "2.5.2",
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "2.5.2",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/fashion-authority",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

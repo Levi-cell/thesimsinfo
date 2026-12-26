@@ -1,0 +1,26 @@
+{
+  "id": "plantar",
+  "slug": "plantar",
+  "type": "truques",
+  "title": "Plantar frutas",
+  "category": "Jardinagem",
+  "summary": "Transforme a colheita em uma nova planta.",
+  "steps": [
+    "Arraste uma fruta do inventário até o terreno livre. Escolha Plantar e confira o montinho de terra."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/gardening-guide/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Nenhuma"
+}

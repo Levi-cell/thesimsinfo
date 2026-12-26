@@ -1,0 +1,26 @@
+{
+  "id": "conflitos",
+  "slug": "conflitos",
+  "type": "guias",
+  "title": "Diagnosticar conflitos",
+  "category": "Manutenção",
+  "summary": "Descubra qual grupo de arquivos provoca o erro.",
+  "steps": [
+    "Com backup feito, mova os mods para fora do jogo e teste em uma partida nova. Saia sem salvar.",
+    "Se o problema sumir, recoloque metade dos arquivos por vez com o jogo fechado. Mantenha cada mod com suas dependências. Reinicie e repita a mesma interação.",
+    "Divida o grupo suspeito até isolar o item. Se cada metade funcionar sozinha, teste combinações e procure duplicatas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/mods-and-the-sims-4-game-updates/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Se o erro continuar sem mods, confira o jogo base com o suporte da EA. Preserve os arquivos originais."
+}

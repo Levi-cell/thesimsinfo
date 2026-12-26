@@ -1,0 +1,25 @@
+{
+  "id": "kit-quarto-ludico-das-maravilhas",
+  "slug": "kit-quarto-ludico-das-maravilhas",
+  "type": "pacotes",
+  "title": "Kit Quarto Lúdico das Maravilhas",
+  "category": "Kit",
+  "summary": "Monte um quarto infantil inspirado em histórias de fantasia.",
+  "steps": [
+    "Se você já instalou este pacote, marque-o em Minha coleção e salve. Na busca, use o filtro de pacote para encontrar fichas relacionadas."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/store/categories/kits"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

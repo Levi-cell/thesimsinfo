@@ -1,0 +1,25 @@
+{
+  "id": "kit-heranca-urbana",
+  "slug": "kit-heranca-urbana",
+  "type": "pacotes",
+  "title": "Kit Herança Urbana",
+  "category": "Kit",
+  "summary": "Combine peças urbanas inspiradas na moda dos anos 2000.",
+  "steps": [
+    "Confira a instalação no seu gerenciador de pacotes. Marque este kit em Minha coleção. No jogo, filtre pelo kit no modo Construção ou no Criar um Sim conforme o tipo de conteúdo."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/buy/addon/the-sims-4-urban-homage-kit"
+  ],
+  "review": "2026-12-26",
+  "public": true
+}

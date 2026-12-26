@@ -1,0 +1,33 @@
+{
+  "id": "showroom",
+  "slug": "showroom",
+  "type": "cc",
+  "title": "The Furniture Showroom",
+  "category": "Móveis",
+  "summary": "Decore seis ambientes com 38 peças, incluindo luminárias e uma cama em forma de coração.",
+  "steps": [
+    "No CurseForge, procure Files e confira a edição V3. Extraia o pacote e coloque os .package em Mods.",
+    "No Modo Construção, filtre por conteúdo personalizado e procure a cama de casal. É uma cama comum, sem funções de mod."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.curseforge.com/sims4/build-buy/the-furniture-showroom"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "sixamcc",
+  "version": "V3",
+  "requirementsKnown": true,
+  "history": [],
+  "dependencies": {},
+  "translation": null,
+  "style": "Estilo não classificado",
+  "mesh": "Nenhuma malha adicional indicada",
+  "recolor": null
+}

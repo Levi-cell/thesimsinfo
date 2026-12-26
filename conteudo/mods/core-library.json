@@ -1,0 +1,38 @@
+{
+  "id": "core-library",
+  "slug": "core-library",
+  "type": "mods",
+  "title": "Core Library",
+  "category": "Bibliotecas",
+  "summary": "Fornece funções compartilhadas para os mods de Lot 51.",
+  "steps": [
+    "Mantenha uma cópia única da biblioteca. Confira a lista de scripts na inicialização e teste uma função do mod dependente. Não há objeto para comprar."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://lot51.cc/mods/core-library"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.43.1",
+  "dependencies": {},
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.43.1",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/core-library",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "instalar",
+  "slug": "instalar",
+  "type": "guias",
+  "title": "Instalar mods e conteúdo personalizado",
+  "category": "Manutenção",
+  "summary": "Separe os arquivos por formato para que o jogo consiga encontrá-los.",
+  "steps": [
+    "Feche o jogo, faça backup e abra a pasta de documentos ativa. Extraia .zip, .rar ou .7z de fonte confiável. Não abra instaladores.",
+    "Coloque .package em Mods. Mantenha .ts4script intacto em Mods ou uma pasta abaixo, salvo orientação mais restrita. Arquivos de lotes e famílias como .trayitem e .blueprint ficam soltos em Tray. Peças extras .package vão em Mods.",
+    "Em Opções de Jogo, Outros, habilite conteúdo personalizado e modificações. Autorize scripts só quando necessário. Aplique e reinicie.",
+    "Confira a lista inicial, o catálogo ou Minha Biblioteca com conteúdo personalizado incluído. Teste numa partida separada."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://help.ea.com/pt-br/articles/the-sims/the-sims-4/how-to-install-mods-the-sims-4/"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "fail": "Confira se faltam bibliotecas e se há uma pasta duplicada dentro da outra."
+}

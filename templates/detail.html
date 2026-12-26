@@ -1,0 +1,37 @@
+<a id="back" href="/{{ section }}/">← Voltar</a>
+<article class="detail {{ section }}" data-item="{{ item.id }}">
+<small>{% include "icon.html" with icon=section %} {{ item.label }} · {{ item.category }}</small>
+<h1>{{ title }}</h1><p class="lead">{{ item.summary }}</p>
+{% if item.author %}<b>{{ item.author }} · Edição {{ item.version|default:"não identificada" }}</b>
+{% if item.note or item.mesh %}<p>{{ item.note }} {% if item.mesh %}{{ item.style }} · {{ item.mesh }}{% endif %}</p>{% endif %}
+{% endif %}
+<div class="actions js"><button data-fav="{{ item.id }}">Favoritar</button><button data-wish="{{ item.id }}">Quero testar</button><button id="add">Adicionar à lista</button><button id="copy">Copiar link</button></div>
+<p>{{ item.platforms|join:" · " }}</p>
+{% if item.command or item.activation == "Avançada" or item.id == "ativar" %}{% include "commands.html" %}{% endif %}
+{% if section != "pacotes" %}
+<div class="box"><b>Requisitos</b><p>Jogo base{% for x in required %} + <a href="{{ x.url }}">{{ x.title }}</a>{% endfor %}{% for x,v in deps %} + <a href="{{ x.url }}">{{ x.title }}</a> {% if v %}{{ v }} ou superior{% endif %} (biblioteca necessária){% endfor %}{% if item.requirementsKnown == False %} · Outros requisitos a conferir no original{% endif %}</p>
+{% if optional %}Extras opcionais {% for x in optional %}<a href="{{ x.url }}">{{ x.title }}</a> {% endfor %}{% endif %}
+<div id="assessment" class="js"></div><a href="/colecao/">Configurar minha coleção</a></div>
+{% endif %}
+{% if item.activation %}<p>Ativação — {{ item.activation }}{% if item.activation|last != "." %}.{% endif %} Faça uma cópia antes. Para desfazer alterações sem opção inversa, recarregue a cópia.</p>{% endif %}
+{% if item.activation and item.activation != "Nenhuma" or item.id == "ativar" %}
+<details id="instrucoes" open><summary>Como abrir a barra de truques</summary>
+<ul><li>Windows e macOS — Control + Shift + C. Confirme com Enter.</li><li>PlayStation — L1 + L2 + R1 + R2. Para interação especial, segure círculo e pressione X.</li><li>Xbox — LB + LT + RB + RT. Para interação especial, segure B e pressione A.</li></ul>
+<p>No computador, a interação especial usa Shift + clique. A ativação avançada indicada pela EA desabilita troféus ou conquistas naquele salvamento nos consoles. Os truques de Construção listados pela EA são exceções. Esse aviso é específico dos consoles.</p>
+<p>Digite um comando por vez e confirme com Enter ou com o botão de confirmação do controle. Para encerrar a ativação avançada, use <code>testingcheats false</code>.</p></details>{% endif %}
+<h2>Passo a passo</h2><ol>{% for step in item.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+{% if item.fail %}<h2>Se não funcionar</h2><p>{{ item.fail }}</p>{% endif %}
+{% if item.author %}
+<a class="button primary" href="{{ item.sources.0 }}">Ver download em {{ item.author }} ↗</a>
+{% if item.translation %}<p><a href="{{ item.translation.url }}">Tradução PT-BR de {{ item.translation.author }} ↗</a> · {{ item.translation.version }} para o mod {{ item.translation.target }}</p><a href="/guias/traducoes/">Como instalar a tradução</a>{% else %}<p>Tradução brasileira sem confirmação.</p>{% endif %}
+<p>Mods e conteúdo personalizado (CC) exigem computador. Nos consoles, veja os <a href="/truques/">recursos nativos</a>. Downloads externos não foram testados. Confira na origem a versão mínima do jogo e possíveis conflitos antes de instalar.</p>
+<h2>Instalar, atualizar ou remover</h2>
+<p>Leia as instruções do criador antes de substituir arquivos. Feche o jogo e faça um <a href="/guias/backup/">backup</a>. Extraia o ZIP. Na pasta The Sims 4 em Documentos/Electronic Arts, coloque .package e eventuais .ts4script intactos em Mods seguindo a estrutura acima. Em Opções de Jogo → Outros, habilite modificações e, se houver scripts, autorize-os. Reinicie e teste numa cópia.</p>
+<p>Para atualizar, guarde a edição antiga fora de Mods antes de instalar a nova. Para remover, confira as instruções do autor, retire os arquivos e traduções e teste sem salvar. Preserve bibliotecas compartilhadas. <a href="/guias/conflitos/">Diagnosticar conflitos</a>.</p>
+<div class="js box"><label>Versão instalada (opcional) <input id="installed" maxlength="40"></label> <button id="install">Marcar como instalado</button> <button id="remove">Remover de Meus mods</button></div>
+<h2>Histórico do criador</h2>{% for h in item.history %}<p>{{ item.author }} · {{ h.version }} · jogo {{ h.game }} ({{ h.platform }}) · {% if h.status == "ok" %}Confirmado pelo criador{% elif h.status == "broken" %}Incompatibilidade informada{% else %}Aguardando verificação{% endif %} · <a href="{{ h.url }}">Consulta em {{ h.date }}</a></p>{% empty %}Sem informação documentada para uma versão específica.{% endfor %}
+{% endif %}
+<h2>Fontes</h2><p>Consulta em {{ item.review }} · Confira a versão na origem.</p>
+{% for url in item.sources %}<p><a href="{{ url }}" rel="noreferrer">Referência {{ forloop.counter }} · {{ url|cut:"https://"|truncatechars:65 }} ↗</a></p>{% endfor %}
+{% if related %}<h2>Veja também</h2><div class="related">{% for x in related %}<a href="{{ x.url }}">{{ x.title }} ↗</a>{% endfor %}</div>{% endif %}
+</article>

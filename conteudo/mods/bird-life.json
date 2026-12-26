@@ -1,0 +1,44 @@
+{
+  "id": "bird-life",
+  "slug": "bird-life",
+  "type": "mods",
+  "title": "Bird Life",
+  "category": "Natureza",
+  "summary": "Veja pássaros pousando e cantando no lote.",
+  "steps": [
+    "Deixe superfícies livres no quintal e observe ao longo do dia. Aves aparecem sozinhas conforme região e horário. Gatos e Cães acrescenta interações."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "required": [
+    "campo"
+  ],
+  "optional": [
+    "pets"
+  ],
+  "sources": [
+    "https://lot51.cc/mods/bird-life"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "author": "Lot 51",
+  "version": "1.1.3",
+  "dependencies": {
+    "core-library": "1.27"
+  },
+  "history": [
+    {
+      "game": "1.130.60",
+      "version": "1.1.3",
+      "status": "ok",
+      "date": "2026-12-26",
+      "url": "https://lot51.cc/mods/bird-life",
+      "platform": "ambos"
+    }
+  ],
+  "translation": null,
+  "requirementsKnown": true
+}

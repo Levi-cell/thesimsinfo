@@ -1,0 +1,26 @@
+{
+  "id": "pausa",
+  "slug": "pausa",
+  "type": "truques",
+  "title": "Pausar a queda das barras",
+  "category": "Necessidades",
+  "summary": "Mantenha as necessidades estáveis durante uma cena.",
+  "steps": [
+    "Após a ativação avançada, abra a interação especial no Sim. Desative a queda das necessidades e observe as barras. Reative no mesmo menu."
+  ],
+  "keywords": [],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "PlayStation",
+    "Xbox"
+  ],
+  "required": [],
+  "optional": [],
+  "sources": [
+    "https://www.ea.com/pt-br/games/the-sims/the-sims-4/faq/cheats"
+  ],
+  "review": "2026-12-26",
+  "public": true,
+  "activation": "Avançada"
+}
