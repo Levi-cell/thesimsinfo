@@ -71,6 +71,18 @@ class Site(SimpleTestCase):
                     self.client.get(route), "rascunho-privado-teste-9271"
                 )
 
+    def test_data_editorial_em_sao_paulo(self):
+        from datetime import datetime, timezone
+
+        from catalogo.validate import dated
+
+        # 02h30 UTC ainda é a noite anterior em São Paulo.
+        instant = datetime(2026, 12, 26, 2, 30, tzinfo=timezone.utc)
+        with patch("django.utils.timezone.now", return_value=instant):
+            self.assertTrue(dated("2026-12-25"))
+            self.assertFalse(dated("2026-12-26"))
+            self.assertFalse(dated("2026-02-30"))
+
     def test_validation(self):
         rows = list(records())
         self.assertTrue(validate(rows))

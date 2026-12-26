@@ -2,6 +2,8 @@ import re
 from datetime import date
 from urllib.parse import urlsplit
 
+from django.utils import timezone
+
 from .data import PLATFORMS, TYPES
 
 
@@ -19,7 +21,14 @@ def secure(url):
 
 
 def dated(value):
-    return isinstance(value, str) and date.fromisoformat(value) <= date.today()
+    # A data editorial segue o fuso da publicação também em estações Windows.
+    if not isinstance(value, str):
+        return False
+    try:
+        parsed = date.fromisoformat(value)
+    except ValueError:
+        return False
+    return parsed.isoformat() == value and parsed <= timezone.localdate()
 
 
 def valid_id(value):

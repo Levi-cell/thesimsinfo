@@ -23,6 +23,8 @@ TEMPLATES = [
     }
 ]
 LANGUAGE_CODE = "pt-br"
+TIME_ZONE = "America/Sao_Paulo"
+USE_TZ = True
 STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "public"
 STATICFILES_DIRS = [BASE_DIR / "static"]
